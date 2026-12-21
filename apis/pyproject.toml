@@ -1,0 +1,17 @@
+[project]
+name = "mri-apis"
+version = "0.1.0"
+description = "HTTP API for rebuilding and comparing MRI scans."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "mri-engine",
+    "pillow>=11",
+    "uvicorn>=0.34",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+mri-engine = { workspace = true }

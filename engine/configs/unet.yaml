@@ -1,0 +1,5 @@
+method: unet
+model: {channels: 32, depth: 4}
+batch: 8
+epochs: 8
+learning_rate: 0.001

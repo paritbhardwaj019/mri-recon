@@ -1,0 +1,16 @@
+[project]
+name = "mri-engine"
+version = "0.1.0"
+description = "Simulates faster MRI scans, rebuilds the images and scores them."
+requires-python = ">=3.12"
+dependencies = [
+    "h5py>=3.12",
+    "numpy>=2.0",
+    "pyyaml>=6.0.5",
+    "scikit-image>=0.25",
+    "torch>=2.16",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12"]
+build-backend = "uv_build"

@@ -1,0 +1,5 @@
+method: varnet
+model: {rounds: 6, channels: 12, depth: 4}
+batch: 2
+epochs: 6
+learning_rate: 0.001

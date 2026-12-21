@@ -1,0 +1,10 @@
+# Joins our Python packages so they share one environment and one lock file.
+[tool.uv.workspace]
+members = ["engine", "apis"]
+
+[dependency-groups]
+dev = ["httpx>=0.28", "pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["engine/tests", "apis/tests"]
+pythonpath = ["apis"]

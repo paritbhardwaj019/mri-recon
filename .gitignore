@@ -1,0 +1,12 @@
+# Data: ~7 GB, download it (see README)
+data/raw/
+
+# Resume-only checkpoints are large; the best models (*.pt, ~30 MB each) can be committed
+checkpoints/*.last.pt
+checkpoints/run.log
+
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/
